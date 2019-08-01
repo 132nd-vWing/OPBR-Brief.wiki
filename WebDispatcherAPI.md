@@ -103,7 +103,7 @@ This is the main wrapper function for posting any data to a REST endpoint. It ca
 ```LUA
   local myTable = { msg: 'hello world'}
 
-  let code = WebDispatcher:post('/test/foo', myTable)
+  local code = WebDispatcher:post('/test/foo', myTable)
   
   if(code == 200)
     print("It worked! ")
@@ -130,7 +130,7 @@ This is the main wrapper function for getting any data to a REST endpoint.
 - **Example**
 
 ```LUA
-  let res, code = WebDispatcher:get('/test/foo')
+  local res, code = WebDispatcher:get('/test/foo')
   
   if(code == 200)
     print("It worked! Got Data:" .. table.concat(res)) -- "It worked! Got Data: {msg: "hello world}"
