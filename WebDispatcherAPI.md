@@ -3,6 +3,7 @@ This page contains the documentation for the WebDispatcher.lua script. The scrip
 The WebDispatcher-class exposes a set of functions aimed to ease communication with a RESTful webserver. The documentation for the endpoints themselves are not covered in this document.
 
 ## **Table of Contents:**
+- [**Table of Contents:**](#table-of-contents)
 - [**Installation:**](#installation)
 - [**Setup:**](#setup)
 - [**Functions:**](#functions)
@@ -54,13 +55,13 @@ A function for creating a new WebDispatcher object. Making a new object is not r
 
 - **Example**
 
-```LUA
-  defaultAPI =  WebDispatcher:new("http://132nd.webserver.com/api/v1", 0)
-  SomeOtherAPI =  WebDispatcher:new("http://www.anotherAPI.com/api/v1")
+  ```LUA
+    defaultAPI =  WebDispatcher:new("http://132nd.webserver.com/api/v1", 0)
+    SomeOtherAPI =  WebDispatcher:new("http://www.anotherAPI.com/api/v1")
 
-  defaultAPI:addTask("AI", "someDesc", {x = 1, y = 2, z = 3})
-  SomeOtherAPI:addTask("AI", "someDesc", {x = 1, y = 2, z = 3})
-```
+    defaultAPI:addTask("AI", "someDesc", {x = 1, y = 2, z = 3})
+    SomeOtherAPI:addTask("AI", "someDesc", {x = 1, y = 2, z = 3})
+  ```
 
 ### WebDispatcher:test()
 
@@ -77,9 +78,9 @@ This is a simple function that polls a testing endpoint and just retrieves an an
 
 - **Example**
 
-```LUA
-  WebDispatcher:test()
-```
+  ```LUA
+    WebDispatcher:test()
+  ```
 
 ### WebDispatcher:post(path as String, payload as Table)
 
@@ -100,15 +101,15 @@ This is the main wrapper function for posting any data to a REST endpoint. It ca
 
 - **Example**
 
-```LUA
-  local myTable = { msg: 'hello world'}
+  ```LUA
+    local myTable = { msg: 'hello world'}
 
-  local code = WebDispatcher:post('/test/foo', myTable)
-  
-  if(code == 200)
-    print("It worked! ")
-  end
-```
+    local code = WebDispatcher:post('/test/foo', myTable)
+    
+    if(code == 200)
+      print("It worked! ")
+    end
+  ```
 
 ### WebDispatcher:get(path as String)
 
@@ -129,10 +130,10 @@ This is the main wrapper function for getting any data to a REST endpoint.
 
 - **Example**
 
-```LUA
-  local res, code = WebDispatcher:get('/test/foo')
-  
-  if(code == 200)
-    print("It worked! Got Data:" .. table.concat(res)) -- "It worked! Got Data: {msg: "hello world}"
-  end
-```
+  ```LUA
+    local res, code = WebDispatcher:get('/test/foo')
+    
+    if(code == 200)
+      print("It worked! Got Data:" .. table.concat(res)) -- "It worked! Got Data: {msg: "hello world}"
+    end
+  ```
