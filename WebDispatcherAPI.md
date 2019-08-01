@@ -3,7 +3,6 @@ This page contains the documentation for the WebDispatcher.lua script. The scrip
 The WebDispatcher-class exposes a set of functions aimed to ease communication with a RESTful webserver. The documentation for the endpoints themselves are not covered in this document.
 
 ## **Table of Contents:**
-- [**Table of Contents:**](#table-of-contents)
 - [**Installation:**](#installation)
 - [**Setup:**](#setup)
 - [**Functions:**](#functions)
