@@ -134,6 +134,6 @@ This is the main wrapper function for getting any data to a REST endpoint.
   let res, code = WebDispatcher:get('/test/foo')
   
   if(code == 200)
-    print("It worked! Got Data:" .. table.concat(res))
+    print("It worked! Got Data:" .. table.concat(res)) -- "It worked! Got Data: {msg: "hello world}"
   end
 ```
